@@ -1,11 +1,11 @@
 # wroteonly
 
 <!-- portfolio-status -->
-**Status:** New — built against a real unattended job in my own stack; not yet production-aged. · **Layer:** Execution controls · **[Portfolio map ›](https://github.com/kkrlstrm)**
+**Status:** New — built against a real unattended job in my own stack; not yet production-aged. · **Layer:** Policy and guardrails · **[Portfolio map ›](https://github.com/kkrlstrm)**
 
 > **Now part of [callusguard](https://github.com/kkrlstrm/callusguard).**
 > wroteonly is the `verify` stage of a five-stage loop — `record → derive → guard → verify → prune` — exposed there as
-> `callus scope declare` / `callus scope verify`. callusguard ships all five stages for both Claude Code and Codex, as one install. This repo stays up and works; callusguard is where the loop closes.
+> `callus scope declare` / `callus scope verify`. callusguard ships all five stages for both Claude Code and Codex, as one install. This repo stays up and works; callusguard is the maintained guardrail package; the wider learning loop, which also proposes skills, sub-agents and routes and measures each change against a control, continues in [runtune](https://github.com/kkrlstrm/runtune).
 
 **Make the agent say what it will touch. Then check.**
 
