@@ -267,7 +267,7 @@ GNU AGPL-3.0 — see [LICENSE](LICENSE). Copyright (C) 2026 Kai Karlstrom.
 
 Part of a portfolio of **governed, AI-native GTM systems** — reference implementations and reusable patterns extracted from a private production stack. In that system this is the check that turns an agent's stated intent into a machine-verified transaction.
 
-**Full portfolio map → [github.com/kkrlstrm](https://github.com/kkrlstrm)**
+**Full portfolio map → [github.com/kkrlstrm](https://github.com/kkrlstrm)** · Built by [Kai Karlstrom](https://kaikarlstrom.com)
 
 Works with:
 - [agent-guard](https://github.com/kkrlstrm/agent-guard) — screens the tool call before it runs; wroteonly checks what the whole run actually did
